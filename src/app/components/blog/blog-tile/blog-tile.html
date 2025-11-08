@@ -1,0 +1,9 @@
+<p-card class="border-4 shadow-2xs bg-purple-950" [routerLink]="['/blog/', blog().attributes.slug]"
+		[header]="blog().attributes.title"
+		[subheader]="blog().attributes.date">
+	<ng-template pTemplate="header">
+		<img [src]="blog().attributes.coverImage" alt="Post Image">
+	</ng-template>
+
+	<p>{{ blog().attributes.description }}</p>
+</p-card>

@@ -1,0 +1,12 @@
+<p-menubar [model]="items" class="pt-3">
+  <ng-template #start>
+	  <img src="/assets/profilepic.png" class="w-10 h-10"/>
+  </ng-template>
+  <ng-template #item let-item let-root="root">
+    <a [href]="item.routerLink" pRipple class="flex items-center p-menubar-item-link">
+      <span>{{ item.label }}</span>
+    </a>
+  </ng-template>
+  <ng-template #end>
+  </ng-template>
+</p-menubar>
